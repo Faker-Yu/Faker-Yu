@@ -1,6 +1,6 @@
 # Yu
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+[双语主页 / Bilingual profile](README.md)
 
 ## 个人介绍
 
