@@ -2,13 +2,13 @@
 
 我开发开源科研工具，也参与 AI 应用的前后端开发。在「寻迹梅庵」项目中，我主导三维数字人的系统设计和 AI 后端，与团队一起把问答和语音服务接入网页端。科研上，我关注深度学习如何理解视频中的变化。
 
-[English](README.md)
+[双语主页 · Bilingual profile](README.md)
 
 ## 精选项目
 
 ### Scientific Figure Design
 
-面向科研绘图和审图的 Codex Skill 与命令行工具。使用同一份图稿定义生成可编辑的 SVG 和 PDF，也可在 Windows 上试用原生 Visio 导出。
+面向科研绘图和审图的 Codex Skill 与命令行工具。使用同一份图稿定义生成可编辑的 SVG 和 PDF，也可在 Windows 上试用原生 Visio 导出（预览功能）。
 
 [项目仓库](https://github.com/a0984076234-byte/scientific-figure-design) · [v0.1.0 发行版](https://github.com/a0984076234-byte/scientific-figure-design/releases/tag/v0.1.0)
 
