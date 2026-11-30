@@ -1,6 +1,6 @@
 # Yu
 
-我开发开源工具，让论文图更容易协作审校，让工程实验能够回放和复现。科研上，我关注深度学习模型如何在视野不断变化时识别和跟踪目标。
+我开发开源科研工具，也参与 AI 应用的前后端开发。在「寻迹梅庵」项目中，我主导三维数字人的系统设计和 AI 后端，与团队一起把问答和语音服务接入网页端。科研上，我关注深度学习如何理解视频中的变化。
 
 [English](README.md)
 
@@ -11,6 +11,12 @@
 面向科研绘图和审图的 Codex Skill 与命令行工具。使用同一份图稿定义生成可编辑的 SVG 和 PDF，也可在 Windows 上试用原生 Visio 导出。
 
 [项目仓库](https://github.com/a0984076234-byte/scientific-figure-design) · [v0.1.0 发行版](https://github.com/a0984076234-byte/scientific-figure-design/releases/tag/v0.1.0)
+
+### Meian Avatar · 寻迹梅庵
+
+可更换角色的三维对话数字人系统，最初用于「寻迹梅庵」校园历史项目。前端用 Vue 和 Three.js 渲染三维角色与面部动画；Django 后端负责资料检索，并接入语言模型和语音合成服务。用户可以在回答旁打开参考资料，核对内容出处。
+
+[项目仓库](https://github.com/a0984076234-byte/meian-avatar) · [演示录像](https://github.com/a0984076234-byte/meian-avatar/releases/tag/v0.1.0)
 
 ### LapTune
 
