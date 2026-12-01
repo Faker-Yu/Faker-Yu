@@ -63,3 +63,8 @@ An open-source tool for reproducible controller tuning in camera-guided race car
   A web-based prop for the short film *Treehole Echo*.
 
   为同名微电影制作的虚拟道具网页。
+
+## Contact · 联系方式
+
+- Email / 邮箱: [yu.qingchen@hotmail.com](mailto:yu.qingchen@hotmail.com)
+- WeChat / 微信: `Yu_makabaka_`

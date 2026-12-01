@@ -37,3 +37,8 @@
 - [银城物业标书工作台](https://github.com/Faker-Yu/yincheng-bid-demo)演示如何关联招标要求与响应章节，便于在导出前逐条人工核对。
 - [Codex Boot Animation](https://github.com/Faker-Yu/Codex-boot-animation)为 Windows 和 macOS 上的 Codex 桌面客户端提供可自定义的启动动画。
 - [树洞回声](https://github.com/Faker-Yu/treehole-echo-props)是为同名微电影制作的虚拟道具网页。
+
+## 联系方式
+
+- 邮箱：[yu.qingchen@hotmail.com](mailto:yu.qingchen@hotmail.com)
+- 微信：`Yu_makabaka_`
