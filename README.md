@@ -26,7 +26,7 @@ A Codex skill and command-line tool for creating and reviewing research figures.
 
 面向科研绘图与审图的 Codex Skill 和命令行工具。它帮助核对图中关系是否与论文方法一致，并从同一份图稿定义导出可编辑的 SVG 和 PDF。Windows 原生 Visio 导出目前为预览功能。
 
-[Repository / 仓库](https://github.com/a0984076234-byte/scientific-figure-design) · [v0.1.0 Release / 发行版](https://github.com/a0984076234-byte/scientific-figure-design/releases/tag/v0.1.0)
+[Repository / 仓库](https://github.com/Faker-Yu/scientific-figure-design) · [v0.1.0 Release / 发行版](https://github.com/Faker-Yu/scientific-figure-design/releases/tag/v0.1.0)
 
 ### Meian Avatar · 寻迹梅庵
 
@@ -34,7 +34,7 @@ A configurable 3D conversational avatar first developed for the Xunji Meian heri
 
 可配置的三维对话数字人，最初为「寻迹梅庵」历史文化项目开发。网页端呈现角色面部动画和语音对话，访客可在回答旁查阅参考资料。我主导系统设计，并与团队完成网页端、对话后端与语音服务的集成。
 
-[Repository / 仓库](https://github.com/a0984076234-byte/meian-avatar) · [Demo recording / 演示录像](https://github.com/a0984076234-byte/meian-avatar/releases/tag/v0.1.0)
+[Repository / 仓库](https://github.com/Faker-Yu/meian-avatar) · [Demo recording / 演示录像](https://github.com/Faker-Yu/meian-avatar/releases/tag/v0.1.0)
 
 ### LapTune
 
@@ -42,23 +42,23 @@ An open-source tool for reproducible controller tuning in camera-guided race car
 
 面向视觉循迹竞赛智能车的开源调参工具，将控制器调试组织成可复现的实验。支持回放行驶遥测数据、通过独立复测比较控制参数，以及在浏览器沙盒中开展闭环转向实验。
 
-[Repository / 仓库](https://github.com/a0984076234-byte/laptune) · [Online sandbox / 在线沙盒](https://a0984076234-byte.github.io/laptune/)
+[Repository / 仓库](https://github.com/Faker-Yu/laptune) · [Online sandbox / 在线沙盒](https://faker-yu.github.io/laptune/)
 
 ## Other Projects · 其他项目
 
-- [Yincheng Bid Review · 银城物业标书工作台](https://github.com/a0984076234-byte/yincheng-bid-demo)
+- [Yincheng Bid Review · 银城物业标书工作台](https://github.com/Faker-Yu/yincheng-bid-demo)
 
   A demo that connects tender requirements to response sections for human review before export.
 
   演示如何关联招标要求与响应章节，便于在导出前逐条人工核对。
 
-- [Codex Boot Animation](https://github.com/a0984076234-byte/Codex-boot-animation)
+- [Codex Boot Animation](https://github.com/Faker-Yu/Codex-boot-animation)
 
   Adds customizable startup animations to the Codex desktop app on Windows and macOS.
 
   为 Windows 和 macOS 上的 Codex 桌面客户端提供可自定义的启动动画。
 
-- [Treehole Echo · 树洞回声](https://github.com/a0984076234-byte/treehole-echo-props)
+- [Treehole Echo · 树洞回声](https://github.com/Faker-Yu/treehole-echo-props)
 
   A web-based prop for the short film *Treehole Echo*.
 
